@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TracePier provides Solana crypto research Playbooks for AI agents, delivered over MCP and a REST API at tracepier.fun. An agent asks one question and a Playbook cross-checks two or more live sources (CoinGecko, Solana RPC, Jupiter, Raydium) to research markets, check token safety and trades, review wallets, LP positions and yields, and grade risk, returning a quoted run with an Ed25519-signed receipt. Agent Guard returns allow, review or deny before an agent signs, sends or swaps. Live runs are free during the beta.
+TracePier delivers AI‑agent‑ready Solana crypto research Playbooks via a REST API and an MCP streaming server. Agents can query market data, token safety, trade activity, wallet holdings, liquidity‑provider positions and yield metrics across sources such as CoinGecko, Solana RPC, Jupiter and Raydium. Each Playbook cross‑checks multiple live sources and returns a signed receipt with risk grading. The platform also offers an Agent Guard that can allow, review or deny actions before signing. Live runs are free during the beta, and developers can integrate the service into autonomous trading bots, portfolio dashboards, or compliance tools.
 
 **Areas:** Company · Crypto · Solana · AI Agents · MCP · DeFi · Blockchain · Risk Analysis
 
@@ -146,18 +146,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.0** — developing · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 35.9** — thin · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 62.1 |
-| Contract governance | 79.1 |
+| Contract quality | 28.9 |
+| Contract governance | 35.6 |
 | Operational transparency | 21.4 |
-| Developer ergonomics | 45.8 |
-| Access clarity | 26.0 |
+| Developer ergonomics | 41.3 |
+| Access clarity | 27.7 |
 
-**Agent readiness 40.6** — agent-ready (gated down from agent-native)
+**Agent readiness 40.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
